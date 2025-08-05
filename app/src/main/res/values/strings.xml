@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MyApplicationChatBot</string>
+    <string name="nama_mahasiswa">ERIKA SHINTA AMELIA</string>
+    <string name="prodi_mahasiswa">Teknik Informatika (S1)</string>
+    <string name="ipk_label">IP Kumulatif</string>
+    <string name="sks_label">SKS Total</string>
+    <string name="profile_image_desc">Foto Profil</string>
+    <string name="chatbot_button_desc">Buka Chatbot</string>
+
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- Layout utama dari dashboard -->
+    <include layout="@layout/content_main" />
+
+    <!-- Tombol Notifikasi di kiri bawah -->
+    <ImageButton
+        android:id="@+id/btnNotification"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="bottom|start"
+        android:layout_margin="16dp"
+        android:background="?android:selectableItemBackgroundBorderless"
+        android:padding="12dp"
+        android:src="@drawable/ic_notifications"
+        android:contentDescription="Notifikasi"
+        android:scaleType="centerInside"
+        android:elevation="6dp" />
+
+
+    <!-- Tombol untuk membuka Chatbot Bottom Sheet -->
+    <ImageButton
+        android:id="@+id/btnChatbot"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:background="@drawable/circle_bg_blue"
+        android:padding="12dp"
+        android:src="@drawable/ic_chatbot"
+        android:contentDescription="@string/chatbot_button_desc"
+        android:scaleType="centerInside"
+        android:elevation="6dp" />
+</FrameLayout>
